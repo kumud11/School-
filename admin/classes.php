@@ -91,8 +91,12 @@ $classes = $stmt->fetchAll();
                         <tbody>
                             <?php foreach ($classes as $class): ?>
                                 <?php
-                                $stmt = $pdo->prepare("SELECT COUNT(*) as cnt FROM subjects WHERE class_id = ?");
-                                $stmt->execute([$class['id']]);
+                                if (databaseTableHasColumn('subjects', 'class_id')) {
+                                    $stmt = $pdo->prepare("SELECT COUNT(*) as cnt FROM subjects WHERE class_id = ?");
+                                    $stmt->execute([$class['id']]);
+                                } else {
+                                    $stmt = $pdo->query("SELECT COUNT(*) as cnt FROM subjects");
+                                }
                                 $subject_count = $stmt->fetch()['cnt'];
                                 ?>
                                 <tr>

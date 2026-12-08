@@ -2,6 +2,32 @@
 
 A complete PHP-based Learning Management System designed for LAN environments with teacher usage tracking and network monitoring dashboard.
 
+## 📸 Screenshots
+
+### Login
+![Login screen](screenshots/01-login.png)
+
+### Admin Dashboard
+![Admin dashboard](screenshots/02-admin-dashboard.png)
+
+### Manage Classes
+![Manage classes](screenshots/03-admin-classes.png)
+
+### Content Library
+![Content library](screenshots/04-admin-content.png)
+
+### Manage Users
+![Manage users](screenshots/05-admin-users.png)
+
+### LAN Monitoring
+![LAN monitoring](screenshots/06-admin-lan.png)
+
+### Teacher — Start Teaching Session
+![Start teaching session](screenshots/07-teacher-dashboard.png)
+
+### Teacher — Mark Attendance
+![Mark attendance](screenshots/08-teacher-attendance.png)
+
 ## 🚀 Features
 
 - **Authentication System**: Role-based login (Admin/Teacher) with session management
