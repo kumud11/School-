@@ -1,0 +1,15 @@
+RewriteEngine On
+RewriteBase /LAN/api/
+
+# Redirect /api/v1/content/class/X/subject/Y/chapter/Z to content.php
+RewriteRule ^v1/content/class/([0-9]+)/subject/([0-9]+)/chapter/([0-9]+)/?$ v1/content.php?class=$1&subject=$2&chapter=$3 [L,QSA]
+
+# Redirect /api/v1/content/class/X/subject/Y to content.php
+RewriteRule ^v1/content/class/([0-9]+)/subject/([0-9]+)/?$ v1/content.php?class=$1&subject=$2 [L,QSA]
+
+# Redirect /api/v1/content/class/X to content.php
+RewriteRule ^v1/content/class/([0-9]+)/?$ v1/content.php?class=$1 [L,QSA]
+
+# Default API v1 routing
+RewriteRule ^v1/?$ v1/index.php [L,QSA]
+RewriteRule ^v1/(.*)$ v1/$1 [L,QSA]

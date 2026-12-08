@@ -1,0 +1,19 @@
+{
+  "name": "lan",
+  "version": "1.0.0",
+  "description": "A complete PHP-based Learning Management System designed for LAN environments with teacher usage tracking and network monitoring dashboard.",
+  "main": "index.js",
+  "scripts": {
+    "test": "node tests/run_e2e.js",
+    "test:e2e": "node tests/run_e2e.js",
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "cypress": "^15.21.0"
+  }
+}

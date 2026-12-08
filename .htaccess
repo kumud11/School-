@@ -1,0 +1,34 @@
+RewriteEngine On
+RewriteBase /LAN/
+
+# Redirect to proper entry point
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [L]
+
+# Security headers
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set X-XSS-Protection "1; mode=block"
+</IfModule>
+
+# Deny access to sensitive files
+<FilesMatch "\.(sql|md|log)$">
+    Deny from all
+</FilesMatch>
+
+<Files "config/database.php">
+    Deny from all
+</Files>
+
+# CORS for LAN access
+<IfModule mod_headers.c>
+    Header set Access-Control-Allow-Origin "*"
+</IfModule>
+
+# PHP Settings
+php_value upload_max_filesize 100M
+php_value post_max_size 120M
+php_value max_execution_time 300
+php_value max_input_time 300

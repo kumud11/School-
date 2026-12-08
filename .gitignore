@@ -1,0 +1,36 @@
+# Dependencies
+/node_modules
+/vendor
+
+# User-generated uploads (private data - not source code)
+/uploads/*
+!/uploads/.gitkeep
+
+# Logs
+*.log
+/logs
+
+# Local tool state / IDE
+/.codex
+/.kilo
+/.kilocode
+/.kiro
+/.opencode
+/.vscode
+.idea
+*.bak
+*.tmp
+*.swp
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Cypress artifacts
+/cypress/videos
+/cypress/screenshots
+/cypress/downloads
+
+# QA scratch artifacts
+/_qa_*.png
